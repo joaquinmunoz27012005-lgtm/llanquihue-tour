@@ -1,0 +1,5 @@
+Ruta de los Lagos;Gastronómico;35000
+Paseo por el Llanquihue;Lacustre;20000
+Excursión Volcán Calbuco;Aventura;45000
+Ruta del Cordero;Gastronómico;28000
+City Tour Puerto Varas;Cultural;15000
