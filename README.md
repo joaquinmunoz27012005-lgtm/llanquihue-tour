@@ -1,14 +1,18 @@
 # Llanquihue Tour App
 
-## Descripción
-Proyecto en Java desarrollado para la agencia **Llanquihue Tour**, encargado de leer datos desde un archivo plano (`tours.txt`), instanciar objetos en un `ArrayList` y realizar operaciones de recorrido y filtrado.
+## Descripción del Sistema
+Aplicación desarrollada en Java para la agencia **Llanquihue Tour**, orientada a optimizar la gestión administrativa mediante la lectura de datos desde un archivo plano (`tours.txt`), almacenamiento en colecciones (`ArrayList`), filtrado de información y aplicando el principio de **composición de clases**.
 
-## Estructura del Proyecto
-- `src/model/Tour.java`: Clase que representa los datos del tour.
-- `src/data/GestorDatos.java`: Clase encargada de leer el archivo plano y almacenarlo en la colección.
-- `src/ui/Main.java`: Clase principal con el método `main`.
-- `resources/tours.txt`: Archivo plano con la información de los tours.
+## Estructura de Paquetes y Clases
+- **`model`**:
+  - `Tour.java`: Clase que representa los datos principales del tour (nombre, tipo, precio) y contiene un objeto de tipo `Guia` (aplicando **composición**).
+  - `Guia.java`: Clase que representa al guía asignado, con atributos de nombre y teléfono.
+- **`data`**:
+  - `GestorDatos.java`: Clase encargada de leer el archivo externo, procesar los datos separados por punto y coma (`;`) y cargarlos en la colección.
+- **`ui`**:
+  - `Main.java`: Clase principal con el método `exec/main` que ejecuta la consola, muestra el listado completo y aplica el filtro por tipo de tour.
 
 ## Instrucciones para Ejecutar
-1. Abre el proyecto en IntelliJ IDEA.
-2. Ejecuta la clase `Main.java` ubicada en el paquete `ui`.
+1. Abre el proyecto en **IntelliJ IDEA**.
+2. Asegúrate de que el archivo `tours.txt` se encuentre dentro de la carpeta `resources`.
+3. Ejecuta la clase `Main.java` ubicada en el paquete `ui`.
