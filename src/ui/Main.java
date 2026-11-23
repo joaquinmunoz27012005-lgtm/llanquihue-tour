@@ -7,7 +7,6 @@ import java.util.ArrayList;
 public class Main {
     public static void main(String[] args) {
         GestorDatos gestor = new GestorDatos();
-
         String rutaArchivo = "resources/tours.txt";
 
         ArrayList<Tour> listaTours = gestor.cargarTours(rutaArchivo);
@@ -18,7 +17,6 @@ public class Main {
         }
 
         System.out.println("   TOURS FILTRADOS (Tipo: Gastronómico)  ");
-
         boolean encontrado = false;
         for (Tour t : listaTours) {
             if (t.getTipo().equalsIgnoreCase("Gastronómico")) {

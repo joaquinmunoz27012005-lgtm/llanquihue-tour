@@ -1,6 +1,7 @@
 package data;
 
 import model.Tour;
+import model.Guia;
 import java.io.File;
 import java.io.FileNotFoundException;
 import java.util.ArrayList;
@@ -17,12 +18,15 @@ public class GestorDatos {
                 if (linea.trim().isEmpty()) continue;
 
                 String[] partes = linea.split(";");
-                if (partes.length == 3) {
+                if (partes.length == 5) {
                     String nombre = partes[0].trim();
                     String tipo = partes[1].trim();
                     int precio = Integer.parseInt(partes[2].trim());
+                    String nombreGuia = partes[3].trim();
+                    String telefonoGuia = partes[4].trim();
 
-                    Tour tour = new Tour(nombre, tipo, precio);
+                    Guia guia = new Guia(nombreGuia, telefonoGuia);
+                    Tour tour = new Tour(nombre, tipo, precio, guia);
                     listaTours.add(tour);
                 }
             }
